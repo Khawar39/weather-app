@@ -1,0 +1,17 @@
+{
+  "name": "weather-search-app",
+  "version": "1.0.0",
+  "description": "A beginner-friendly weather search app built with Vite, React, JavaScript, and plain CSS.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {}
+}
